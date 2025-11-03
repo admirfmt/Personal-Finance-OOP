@@ -1,0 +1,3 @@
+lön|22000,00|inkomst|2025-01-02
+donation|20000,00|inkomst|2025-03-04
+faktura|-5000,00|utgift|2025-05-06
